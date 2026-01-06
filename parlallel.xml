@@ -1,0 +1,72 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="cross browser testing" parallel="tests" thread-count="5">
+	<test name="testing on chrome filter">
+		<parameter name="browser" value="chrome"></parameter>
+		<classes>
+			<class name="tests.Search_shoewithfilter" />
+		</classes>
+	</test>
+	<test name="testing on edge filter">
+		<parameter name="browser" value="edge"></parameter>
+		<classes>
+			<class name="tests.Search_shoewithfilter" />
+		</classes>
+	</test>
+	<test name="testing on chrome valid creds">
+		<parameter name="browser" value="chrome"></parameter>
+		<classes>
+			<class name="tests.Loginwithvalid_creds" />
+		</classes>
+	</test>
+	<test name="testing on edge valid creds">
+		<parameter name="browser" value="edge"></parameter>
+		<classes>
+			<class name="tests.Loginwithvalid_creds" />
+		</classes>
+	</test>
+	<test name="testing on chrome shoe">
+		<parameter name="browser" value="chrome"></parameter>
+		<classes>
+			<class name="tests.Search_shoe" />
+		</classes>
+	</test>
+	<test name="testing on edge shoe">
+		<parameter name="browser" value="edge"></parameter>
+		<classes>
+			<class name="tests.Search_shoe" />
+		</classes>
+	</test>
+	<test name="testing on chrome profile edit">
+		<parameter name="browser" value="chrome"></parameter>
+		<classes>
+			<class name="tests.Login_profileedit" />
+		</classes>
+	</test>
+	<test name="testing on edge profile edit">
+		<parameter name="browser" value="edge"></parameter>
+		<classes>
+			<class name="tests.Login_profileedit" />
+		</classes>
+	</test>
+
+	<test name="testing on chrome Login">
+		<parameter name="browser" value="chrome"></parameter>
+		<classes>
+			<class name="tests.Logintest" />
+		</classes>
+	</test>
+	<test name="testing on edge Login">
+		<parameter name="browser" value="edge"></parameter>
+		<classes>
+			<class name="tests.Logintest" />
+		</classes>
+	</test>
+	
+
+
+	
+
+</suite>
+	
+

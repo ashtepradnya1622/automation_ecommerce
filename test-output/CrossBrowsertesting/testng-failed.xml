@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite thread-count="3" parallel="tests" name="Failed suite [CrossBrowsertesting]">
+  <test thread-count="3" parallel="tests" name="Test on chrome(failed)">
+    <parameter name="browser" value="chrome"/>
+    <classes>
+      <class name="tests.Login_profileedit">
+        <methods>
+          <include name="setup"/>
+          <include name="profileedit"/>
+          <include name="tearDown"/>
+        </methods>
+      </class> <!-- tests.Login_profileedit -->
+    </classes>
+  </test> <!-- Test on chrome(failed) -->
+  <test thread-count="3" parallel="tests" name="Test on edge(failed)">
+    <parameter name="browser" value="edge"/>
+    <classes>
+      <class name="tests.Login_profileedit">
+        <methods>
+          <include name="setup"/>
+          <include name="profileedit"/>
+          <include name="tearDown"/>
+        </methods>
+      </class> <!-- tests.Login_profileedit -->
+    </classes>
+  </test> <!-- Test on edge(failed) -->
+</suite> <!-- Failed suite [CrossBrowsertesting] -->
